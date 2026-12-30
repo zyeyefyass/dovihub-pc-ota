@@ -1,0 +1,23 @@
+{
+  "alg": "Ed25519",
+  "key_id": "f3d46241545e13f1",
+  "payload": {
+    "schema": 1,
+    "product": "dovihub-windows",
+    "release_seq": 2,
+    "version": "1.5.3",
+    "min_version": "1.5.3",
+    "build_date": "2026-12-30",
+    "changelog": [
+      "离线精准刮削底座与 :2027 局域网元数据共享（dovihub-meta/v1），支持自动入库、人工锁定、Bangumi 免密与 TMDB 自备密钥补全",
+      "手机端遥控器 Phase 2 升级：未播片引导、息屏秒重连、手机传外挂字幕、设备撤销与客厅服务安全控制（移除系统休眠/关机）",
+      "v1.5.2 群测排雷与兼容强化：修复语音字幕模块调用、完整兜底 Win10 1607 无 curl.exe 环境、《苔丝》静态帧 EOF 脱困与低帧率保护"
+    ],
+    "download_url": "https://115cdn.com/s/swlie1j3zrg?password=a7f6&",
+    "access_code": "a7f6",
+    "sha256_zip": "671d26aecaa58893a0a0d20f037b364dd1ac1e1e03814cfb0f252246042d118d",
+    "extra_mirrors": [],
+    "release_notes_url": ""
+  },
+  "signature": "M9qx93vLb8CteApk1GU8pqYad0FHkGnwNUaUVnjamZWsAeFJi0Ux+fOETNOfK8QPGihtkn8Y8YrGdc4GM0u3CQ=="
+}
